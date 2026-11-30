@@ -142,17 +142,23 @@ const collections = [
 		['Midnight Lace-Up Stilettos', 'Black · Pointed toe', 42000, makeShoeImage(17)],
 		['Polka Dot Bow Slingbacks', 'Brown · Polka dot bow', 32000, makeShoeImage(18)]
 	] },
-	{ id: 'mens-slides', title: "Men's Slides", intro: 'Everyday comfort slides for men', products: [
-		['Colour-Block Foam Slides', 'Mint, blush and cream · Sculpted sole', 25000, makeCatalogImage('mens-slides', 0)],
-		['Cream Moulded Slides', 'Cream · Textured foam', 28000, makeCatalogImage('mens-slides', 1)],
-		['Royal Blue Comfort Slides', 'Blue · Sculpted foam sole', 32000, makeCatalogImage('mens-slides', 2)],
-		['Caramel Sculpted Slides', 'Brown · Textured foam', 30000, makeCatalogImage('mens-slides', 3)],
-		['Earth-Tone Foam Slides', 'Neutral shades · Assorted colours', 35000, makeCatalogImage('mens-slides', 4)],
-		['Stone-Tone Everyday Slides', 'Stone · Moulded foam', 32000, makeCatalogImage('mens-slides', 5)],
-		['Chestnut Textured Slides', 'Chestnut · Deep footbed', 35000, makeCatalogImage('mens-slides', 6)],
-		['Beige Casual Slides', 'Beige · Everyday wear', 38000, makeCatalogImage('mens-slides', 7)],
-		['Blue Double-Strap Slides', 'Blue · Open-toe double strap', 28000, makeCatalogImage('mens-slides', 8)],
-		['Powder Blue Comfort Slides', 'Light blue · Soft strap', 40000, makeCatalogImage('mens-slides', 9)]
+	{ id: 'mens-slides', title: 'Slides', intro: 'Easy everyday styles, from casual to polished', products: [
+		['Olive & Cream Cross-Strap Slides', 'Two-tone straps · Flat footbed', 18000, makeCatalogImage('mens-slides', 0)],
+		['Tan Textured Strap Slides', 'Warm brown · Wide-band style', 17500, makeCatalogImage('mens-slides', 1)],
+		['Silver Shine Slides', 'Metallic silver · Single wide strap', 18000, makeCatalogImage('mens-slides', 2)],
+		['Blush Blossom Platform Slides', 'Pink · Floral strap details', 15000, makeCatalogImage('mens-slides', 3)],
+		['Sage Comfort Slides', 'Sage green · Moulded footbed', 16000, makeCatalogImage('mens-slides', 4)],
+		['Colour-Block Cushion Slides', 'Mint, blush and cream · Sculpted sole', 18000, makeCatalogImage('mens-slides', 5)],
+		['Cream Everyday Slides', 'Cream · Textured foam', 15000, makeCatalogImage('mens-slides', 6)],
+		['Royal Blue Sculpted Slides', 'Blue · Contoured sole', 15000, makeCatalogImage('mens-slides', 7)],
+		['Caramel Comfort Slides', 'Warm brown · Textured footbed', 17000, makeCatalogImage('mens-slides', 8)],
+		['Stone Grey Slides', 'Grey · Lightweight moulded style', 16000, makeCatalogImage('mens-slides', 9)],
+		['Black Double-Band Slides', 'Black · Everyday two-strap style', 18000, makeCatalogImage('mens-slides', 10)],
+		['Sky Blue Strap Slides', 'Blue · Open-toe strap style', 16000, makeCatalogImage('mens-slides', 11)],
+		['Brown Beach Strap Slides', 'Brown · Casual double strap', 18000, makeCatalogImage('mens-slides', 12)],
+		['Black Buckle Slides', 'Black · Twin buckle straps', 19000, makeCatalogImage('mens-slides', 13)],
+		['Sand Beige Cushion Slides', 'Beige · Thick comfort sole', 16000, makeCatalogImage('mens-slides', 14)],
+		['White & Cocoa Strap Slides', 'Cream and brown · Contrast straps', 18000, makeCatalogImage('mens-slides', 15)]
 	] },
 	{ id: 'slippers', title: 'Slippers', intro: 'Fresh styles for everyday comfort', products: [
 		['Navy Serenity H-Strap Slides', 'Navy · Double strap', 45000, makeSlipperImage(0)],

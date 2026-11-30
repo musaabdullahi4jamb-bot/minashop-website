@@ -60,6 +60,10 @@
 .site-header .wordmark { left: auto; position: static; top: auto; transform: none; }
 .site-header .main-nav { font-size: 10px; }
 .header-actions { gap: 18px; }
+.payment-indicator { align-items: center; color: var(--ink); display: inline-flex; font: 700 9px 'DM Mono', monospace; gap: 5px; white-space: nowrap; }
+.nigeria-flag { border: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, 1fr); height: 15px; overflow: hidden; width: 24px; }
+.nigeria-flag span:nth-child(odd) { background: #008751; }
+.nigeria-flag span:nth-child(2) { background: #fff; }
 .header-search { background: #fff; border: 1px solid var(--line); box-shadow: 0 14px 28px rgba(36,35,35,.08); padding: 12px; position: absolute; right: 5vw; top: calc(100% + 8px); width: min(340px, 90vw); z-index: 8; }
 .header-search input { border: 0; font-size: 13px; outline: 0; width: 100%; }
 .search-button[aria-expanded="true"] { color: #e7826c; }
@@ -128,6 +132,7 @@
   .site-header .wordmark { font-size: 18px; }
   .site-header .logo-image { height: 52px; width: 52px; }
   .header-actions { gap: 6px; }
+  .payment-currency { display: none; }
   .section-heading { flex-direction: column; }
   .section-heading .text-link { align-self: start; }
   .catalog-group-heading { align-items: start; flex-direction: column; }
