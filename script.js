@@ -143,6 +143,18 @@ const collections = [
 		['Midnight Lace-Up Stilettos', 'Black · Pointed toe', 42000, makeShoeImage(17)],
 		['Polka Dot Bow Slingbacks', 'Brown · Polka dot bow', 32000, makeShoeImage(18)]
 	] },
+	{ id: 'mens-slides', title: "Men's Slides", intro: 'Everyday slides and palm styles for men', products: [
+		['Black Cross-Strap Slides', 'Black · Double cross straps', 25000, makeIllustration('mens-palm', 0)],
+		['Brown Double-Strap Slides', 'Brown · Classic double strap', 28000, makeIllustration('mens-palm', 1)],
+		['Brown Buckle-Detail Slides', 'Brown · Buckle-style straps', 32000, makeIllustration('mens-palm', 2)],
+		['Black H-Strap Slides', 'Black · H-strap style', 30000, makeIllustration('mens-palm', 3)],
+		['Brown Woven-Look Slides', 'Brown · Woven upper', 35000, makeIllustration('mens-palm', 4)],
+		['Suede-Look Crossover Slides', 'Brown · Crossover style', 32000, makeIllustration('mens-palm', 5)],
+		['Croc-Embossed-Look Slides', 'Black · Textured strap style', 35000, makeIllustration('mens-palm', 6)],
+		['Closed-Toe Leather-Look Mules', 'Dark brown · Closed-toe mule', 38000, makeIllustration('mens-palm', 7)],
+		['Toe-Loop Leather-Look Slides', 'Brown · Toe-loop design', 28000, makeIllustration('mens-palm', 8)],
+		['Premium Woven-Look Slides', 'Brown · Woven strap detail', 40000, makeIllustration('mens-palm', 9)]
+	] },
 	{ id: 'slippers', title: 'Slippers', intro: 'Fresh styles for everyday comfort', products: [
 		['Navy Serenity H-Strap Slides', 'Navy · Double strap', 45000, makeSlipperImage(0)],
 		['Everyday Edit Comfort Slides', 'Black, red and neutral styles', 25000, makeSlipperImage(1)],
@@ -195,7 +207,7 @@ collections.forEach((collection) => {
 	if (collection.id === 'bags') group.classList.add('catalog-group-bags');
 	group.id = `category-${collection.id}`;
 	group.dataset.category = collection.id;
-	group.innerHTML = `<div class="catalog-group-heading"><div><p class="eyebrow">${collection.id === 'bags' || collection.id === 'slippers' || collection.id === 'shoes' || collection.id === 'jewelry' ? 'Collection' : 'Minashop sample edit'}</p><h3>${collection.title}</h3></div><p>${collection.intro}</p></div><div class="category-grid"></div>`;
+	group.innerHTML = `<div class="catalog-group-heading"><div><p class="eyebrow">${collection.id === 'bags' || collection.id === 'slippers' || collection.id === 'shoes' || collection.id === 'mens-slides' || collection.id === 'jewelry' ? 'Collection' : 'Minashop sample edit'}</p><h3>${collection.title}</h3></div><p>${collection.intro}</p></div><div class="category-grid"></div>`;
 	const grid = group.querySelector('.category-grid');
 	collection.products.forEach((product, productIndex) => {
 		const card = cardTemplates[0].cloneNode(true);
@@ -203,7 +215,7 @@ collections.forEach((collection) => {
 		card.dataset.search = `${productName} ${variant} ${collection.title}`.toLowerCase();
 		card.dataset.priceType = displayPrice ? displayPrice.startsWith('Est. ') ? 'estimate' : 'range' : 'fixed';
 		const productTag = card.querySelector('.product-tag');
-		const hideProductTag = collection.id === 'lipglosses' || collection.id === 'jewelry' || collection.id === 'bags' || collection.id === 'slippers' || collection.id === 'shoes' || collection.id === 'perfumes' || collection.id === 'vintage-scarf' && productIndex < 4;
+		const hideProductTag = collection.id === 'lipglosses' || collection.id === 'jewelry' || collection.id === 'bags' || collection.id === 'slippers' || collection.id === 'shoes' || collection.id === 'mens-slides' || collection.id === 'perfumes' || collection.id === 'vintage-scarf' && productIndex < 4;
 		if (hideProductTag) productTag.remove();
 		else productTag.textContent = 'Sample';
 		card.querySelector('h3').textContent = productName;

@@ -146,10 +146,12 @@
 .product-meta strong { font: 700 11px 'DM Mono', monospace; text-align: right; white-space: nowrap; }
 #category-bags .product-meta { flex-direction: column; gap: 7px; }
 #category-bags .product-meta strong { font-size: 13px; text-align: left; }
-#category-slippers .product-meta { flex-direction: column; gap: 7px; }
-#category-slippers .product-meta strong { font-size: 13px; text-align: left; }
-#category-shoes .product-meta { flex-direction: column; gap: 7px; }
-#category-shoes .product-meta strong { font-size: 13px; text-align: left; }
+#category-slippers .product-meta,
+#category-shoes .product-meta,
+#category-mens-slides .product-meta { flex-direction: column; gap: 7px; }
+#category-slippers .product-meta strong,
+#category-shoes .product-meta strong,
+#category-mens-slides .product-meta strong { font-size: 13px; text-align: left; }
 #category-perfumes .product-meta { flex-direction: column; gap: 7px; }
 #category-perfumes .product-meta strong { font-size: 13px; text-align: left; }
 #category-lipglosses .product-meta { flex-direction: column; gap: 7px; }
