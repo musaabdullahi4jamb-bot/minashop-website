@@ -144,7 +144,6 @@ const collections = [
 	] },
 	{ id: 'mens-slides', title: 'Slides', intro: 'Easy everyday styles, from casual to polished', products: [
 		['Olive & Cream Cross-Strap Slides', 'Two-tone straps · Flat footbed', 18000, makeCatalogImage('mens-slides', 0)],
-		['Tan Textured Strap Slides', 'Warm brown · Wide-band style', 17500, makeCatalogImage('mens-slides', 1)],
 		['Silver Shine Slides', 'Metallic silver · Single wide strap', 18000, makeCatalogImage('mens-slides', 2)],
 		['Blush Blossom Platform Slides', 'Pink · Floral strap details', 15000, makeCatalogImage('mens-slides', 3)],
 		['Sage Comfort Slides', 'Sage green · Moulded footbed', 16000, makeCatalogImage('mens-slides', 4)],
