@@ -59,7 +59,6 @@ const makeLipProductImage = (filename) => `assets/products/lipglosses/marketplac
 const makeBagImage = (index) => `assets/products/bags/${String(index + 1).padStart(2, '0')}.jpeg`;
 const makeSlipperImage = (index) => `assets/products/slippers/${String(index + 1).padStart(2, '0')}.jpeg`;
 const makeShoeImage = (index) => `assets/products/shoes/${String(index + 1).padStart(2, '0')}.jpeg`;
-const makeIllustration = (category, index) => `assets/products/${category}/${String(index + 1).padStart(2, '0')}.svg`;
 const catalog = document.querySelector('.product-grid');
 const cardTemplates = [...catalog.querySelectorAll('.product-card')];
 const collections = [
@@ -143,17 +142,17 @@ const collections = [
 		['Midnight Lace-Up Stilettos', 'Black · Pointed toe', 42000, makeShoeImage(17)],
 		['Polka Dot Bow Slingbacks', 'Brown · Polka dot bow', 32000, makeShoeImage(18)]
 	] },
-	{ id: 'mens-slides', title: "Men's Slides", intro: 'Everyday slides and palm styles for men', products: [
-		['Black Cross-Strap Slides', 'Black · Double cross straps', 25000, makeIllustration('mens-palm', 0)],
-		['Brown Double-Strap Slides', 'Brown · Classic double strap', 28000, makeIllustration('mens-palm', 1)],
-		['Brown Buckle-Detail Slides', 'Brown · Buckle-style straps', 32000, makeIllustration('mens-palm', 2)],
-		['Black H-Strap Slides', 'Black · H-strap style', 30000, makeIllustration('mens-palm', 3)],
-		['Brown Woven-Look Slides', 'Brown · Woven upper', 35000, makeIllustration('mens-palm', 4)],
-		['Suede-Look Crossover Slides', 'Brown · Crossover style', 32000, makeIllustration('mens-palm', 5)],
-		['Croc-Embossed-Look Slides', 'Black · Textured strap style', 35000, makeIllustration('mens-palm', 6)],
-		['Closed-Toe Leather-Look Mules', 'Dark brown · Closed-toe mule', 38000, makeIllustration('mens-palm', 7)],
-		['Toe-Loop Leather-Look Slides', 'Brown · Toe-loop design', 28000, makeIllustration('mens-palm', 8)],
-		['Premium Woven-Look Slides', 'Brown · Woven strap detail', 40000, makeIllustration('mens-palm', 9)]
+	{ id: 'mens-slides', title: "Men's Slides", intro: 'Everyday comfort slides for men', products: [
+		['Colour-Block Foam Slides', 'Mint, blush and cream · Sculpted sole', 25000, makeCatalogImage('mens-slides', 0)],
+		['Cream Moulded Slides', 'Cream · Textured foam', 28000, makeCatalogImage('mens-slides', 1)],
+		['Royal Blue Comfort Slides', 'Blue · Sculpted foam sole', 32000, makeCatalogImage('mens-slides', 2)],
+		['Caramel Sculpted Slides', 'Brown · Textured foam', 30000, makeCatalogImage('mens-slides', 3)],
+		['Earth-Tone Foam Slides', 'Neutral shades · Assorted colours', 35000, makeCatalogImage('mens-slides', 4)],
+		['Stone-Tone Everyday Slides', 'Stone · Moulded foam', 32000, makeCatalogImage('mens-slides', 5)],
+		['Chestnut Textured Slides', 'Chestnut · Deep footbed', 35000, makeCatalogImage('mens-slides', 6)],
+		['Beige Casual Slides', 'Beige · Everyday wear', 38000, makeCatalogImage('mens-slides', 7)],
+		['Blue Double-Strap Slides', 'Blue · Open-toe double strap', 28000, makeCatalogImage('mens-slides', 8)],
+		['Powder Blue Comfort Slides', 'Light blue · Soft strap', 40000, makeCatalogImage('mens-slides', 9)]
 	] },
 	{ id: 'slippers', title: 'Slippers', intro: 'Fresh styles for everyday comfort', products: [
 		['Navy Serenity H-Strap Slides', 'Navy · Double strap', 45000, makeSlipperImage(0)],
@@ -223,7 +222,7 @@ collections.forEach((collection) => {
 		card.querySelector('.product-meta strong').textContent = displayPrice || formatNaira(price);
 		card.querySelector('.add-button').dataset.product = productName;
 		card.querySelector('img').src = image;
-		card.querySelector('img').alt = collection.id === 'lipglosses' || collection.id === 'jewelry' || collection.id === 'vintage-scarf' && productIndex < 4 ? productName : image.endsWith('.svg') ? `Illustrative artwork for ${productName}` : collection.id === 'bags' || collection.id === 'slippers' || collection.id === 'shoes' || collection.id === 'perfumes' ? productName : `Sample ${collection.title.toLowerCase()} photo illustrating ${productName}`;
+		card.querySelector('img').alt = collection.id === 'lipglosses' || collection.id === 'jewelry' || collection.id === 'mens-slides' || collection.id === 'vintage-scarf' && productIndex < 4 ? productName : image.endsWith('.svg') ? `Illustrative artwork for ${productName}` : collection.id === 'bags' || collection.id === 'slippers' || collection.id === 'shoes' || collection.id === 'perfumes' ? productName : `Sample ${collection.title.toLowerCase()} photo illustrating ${productName}`;
 		grid.appendChild(card);
 	});
 	catalog.appendChild(group);
@@ -244,7 +243,7 @@ featuredProducts.forEach(({ collection, product }, index) => {
 	slide.dataset.category = collection.id;
 	slide.setAttribute('aria-hidden', index !== 0);
 	slide.inert = index !== 0;
-	slide.innerHTML = `<img src="${image}" alt="${collection.id === 'lipglosses' || collection.id === 'jewelry' || collection.id === 'vintage-scarf' ? name : image.endsWith('.svg') ? `Illustrative artwork for ${name}` : collection.id === 'perfumes' ? name : `Sample ${collection.title.toLowerCase()} photo illustrating ${name}`}"><div class="carousel-copy"><p class="eyebrow">${collection.title}</p><h2>${name}</h2><p>${variant}</p><strong>${displayPrice || formatNaira(price)}</strong><a class="carousel-link" href="#category-${collection.id}">Explore ${collection.title} <span>↗</span></a></div>`;
+	slide.innerHTML = `<img src="${image}" alt="${collection.id === 'lipglosses' || collection.id === 'jewelry' || collection.id === 'mens-slides' || collection.id === 'vintage-scarf' ? name : image.endsWith('.svg') ? `Illustrative artwork for ${name}` : collection.id === 'perfumes' ? name : `Sample ${collection.title.toLowerCase()} photo illustrating ${name}`}"><div class="carousel-copy"><p class="eyebrow">${collection.title}</p><h2>${name}</h2><p>${variant}</p><strong>${displayPrice || formatNaira(price)}</strong><a class="carousel-link" href="#category-${collection.id}">Explore ${collection.title} <span>↗</span></a></div>`;
 	carouselTrack.appendChild(slide);
 });
 
