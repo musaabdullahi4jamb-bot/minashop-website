@@ -152,8 +152,7 @@ const collections = [
 		['Brown Stitched Cross-Strap Slides', 'Brown · Wide stitched straps', 15000, makeCatalogImage('mens-slides', 6)],
 		['Suede Crossover Slides', 'Black suede · Crossover style reference', 17000, makeCatalogImage('mens-slides', 7)],
 		['Black Croc-Pattern Palm Slides', 'Black · Textured toe-loop style', 16000, makeCatalogImage('mens-slides', 8)],
-		['Premium Woven Leather Palm Slides', 'Woven leather styles · Reference image', 18000, makeCatalogImage('mens-slides', 9)],
-		['Black Twin-Buckle Slides', 'Black · Adjustable double buckles', 16000, makeCatalogImage('mens-slides', 10)]
+		['Premium Woven Leather Palm Slides', 'Woven leather styles · Reference image', 18000, makeCatalogImage('mens-slides', 9)]
 	] },
 	{ id: 'slippers', title: 'Slippers', intro: 'Fresh styles for everyday comfort', products: [
 		['Navy Serenity H-Strap Slides', 'Navy · Double strap', 45000, makeSlipperImage(0)],
